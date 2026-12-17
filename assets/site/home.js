@@ -47,11 +47,11 @@ if(feed){let k=0,t=null,run=false;
     document.addEventListener('visibilitychange',()=>{if(!document.hidden&&run&&k<FEED.length)t=setTimeout(step,400)})}
 }
 
-/* WhatsApp surface: the car-service conversation, looping while visible */
+/* AskGogo app conversation: the car-service conversation, looping while visible */
 const ICON_OK='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2.5 6.5l2.2 2.2L9.5 3.8"/></svg>';
 const STORY=[
   [{me:'Get my car serviced before the Mysuru drive on Saturday.'}],
-  [{card:`<p class="kk">Remembered</p><p class="v">Hatchback · usual centre in Rajajinagar · mornings</p><p class="meta">You told Gogo on WhatsApp · 2 Sep</p>`}],
+  [{card:`<p class="kk">Remembered</p><p class="v">Hatchback · usual centre in Rajajinagar · mornings</p><p class="meta">You told Gogo in chat · 2 Sep</p>`}],
   [{gg:'The drive is on Sat 24 Oct, so the service needs to finish by Fri 23 Oct. I’ll look for a morning slot.'}],
   [{gg:'Found Thu 22 Oct, 9:30 am, with pickup from home.'}],
   [{card:`<p class="kk" style="color:var(--accent-ink)">Needs your approval</p><div class="rows"><div><span>Service</span><span>General service</span></div><div><span>When</span><span>Thu 22 Oct, 9:30 am</span></div><div><span>Pickup</span><span>From home</span></div></div><div class="acts"><span class="fake dark">Approve booking</span><span class="fake">Not now</span></div>`,cls:'approval'}],
